@@ -1,12 +1,12 @@
 [
   {
     "category": "Reaction",
-    "score": 80,
+    "score": 800,
     "icon": "./assets/images/icon-reaction.svg"
   },
   {
     "category": "Memory",
-    "score": 92,
+    "score": 929,
     "icon": "./assets/images/icon-memory.svg"
   },
   {
